@@ -17,5 +17,6 @@ SRS (Procedure):
 7. Verify the diagrams to ensure that all system requirements are represented correctly.
 DIAGRAMS:
 
+
 RESULT:
 Thus, the SRS for the ATM & Banking System was successfully prepared, and the six UML diagrams representing the system's structure and behaviour were identified and designed.
